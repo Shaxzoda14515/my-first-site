@@ -7,7 +7,7 @@ const RegisterPage = lazy(() => import('./pages/RegisterPage'));
 function RouteFallback() {
   return (
     <div style={{ padding: '24px', textAlign: 'center', fontFamily: 'Segoe UI, sans-serif' }}>
-      Sahifa yuklanmoqda...
+      Sahifa yuklanmoqda...!
     </div>
   );
 }
