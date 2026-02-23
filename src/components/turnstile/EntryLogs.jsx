@@ -4,7 +4,7 @@ function EntryLogs({ entryLogs }) {
   return (
     <section className="panel">
       <div className="panel-header">
-        <h3>Oxirgi kirishlar</h3>
+        <h3>Oquvchilarni oxigi kirishlari</h3>
       </div>
 
       {entryLogs.length === 0 ? (
