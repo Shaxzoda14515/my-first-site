@@ -17,7 +17,7 @@ function App() {
     <Suspense fallback={<RouteFallback />}>
       <Routes>
         <Route path="/" element={<TurnstilePage />} />
-        <Route path="/register" element={<RegisterPage />} />
+        <Route path="/royaxt" element={<RegisterPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Suspense>
